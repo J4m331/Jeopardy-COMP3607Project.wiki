@@ -118,7 +118,7 @@ This project applies Object-Oriented Design, SOLID principles, and three design 
 
 ### **UML Class Diagram**
 
-![](/ClassDiagram.png)
+[View Here](https://github.com/J4m331/Jeopardy-COMP3607Project/blob/main/ClassDiagram.png)
 
 ---
 
