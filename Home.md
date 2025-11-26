@@ -4,7 +4,7 @@
 
 ### **Team Members**
 
-* *Jameel Ali -*
+* *Jameel Ali -816040972*
 * *Matthew Moodoo - 816039942*
 * *Nathan Baptiste - 816039236*
 
@@ -116,8 +116,6 @@ This project applies Object-Oriented Design, SOLID principles, and three design 
 
 ## **Class Diagram**
 
-Describe the class diagram here.
-
 ### **UML Class Diagram**
 
 ![](/ClassDiagram.png)
@@ -221,4 +219,4 @@ Not applicable - UI components use Swing dialogs which require manual testing.
 
 ## **Demo Video**
 **Demo Video:**
-*Insert Link Here*
+*https://youtu.be/aVqUsg7Gx90*
